@@ -1,0 +1,24 @@
+# Arduino build artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.eep
+*.lss
+*.sym
+
+# Arduino IDE
+*.bak
+*.tmp
+
+# Local secrets
+secrets.h
+**/secrets.h
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
